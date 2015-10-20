@@ -40,3 +40,5 @@ In addition to automated tests we use checkstyle and Sonar for static analysis o
 ![Continuous Integration](https://github.com/azbarcea/awsome-software-engineering/blob/master/files/spectrum-systems-CD.png)
 
 Because of the large number of projects we contribute to, we developed solutions for automated deployment of services as scale, mostly for making our testing more efficient, but also to automate the deployment of our own infrastructure. We run our services not only on local computers or network but also in a number of clouds (like AWS and GCE) and coloc datacenters (Hetzner). Based on our needs we can automatically deploy, configure and wire together within minutes services at multiple locations using devops tools like Ansible, Puppet, Chef or SaltStack using Apache Brooklyn as an orchestrator.
+
+Finally, we use modern tools based on markdown files and git to write or generate documentation.

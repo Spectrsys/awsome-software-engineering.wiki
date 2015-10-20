@@ -25,5 +25,17 @@ Our key principles are:
 
 4. We complement testing and static analysis with active monitoring of our services, to provide robust, highly-available solutions. We recognize that software development is a complex activity and bugs and inefficiencies are not always easy to spot and eliminate. It is however possible to achieve extremely robust solutions by introducing enough redundancy in the architecture, doubled by monitoring services capable to detect and isolate anomalies.
 
+
 ![Continuous Integration](https://github.com/azbarcea/awsome-software-engineering/blob/master/files/spectrum-systems-CI.png)
 
+Our Continuous Delivery pipeline is centered around a few top of the line, widely used products in the space.
+
+We organize our work using Jira or Redmine. They have very useful features and extensions (such as Scrum/Kanban boards or Gantt charts) to plan and schedule work. They provide good visibility to participants into what's being achieved and what remains to be done, allowing both our employees and our customers to plan derivative work.
+
+All code is maintained and versioned in an SCM repository. While we have experience with a few scm tools, from ClearCase to Subversion and Git, Git is by far our preferred tool because of its power and flexibility. For its technical (and social) merits, Git is currently the industry standard.
+
+We use Jenkins for Continuous Integration. This ensures repeatable build and test results. We use Jenkins not only for automated builds of code just contributed, but also for build and delivery pipelines of downstream projects. For that reason the manual QA (both internal and on the customer side) is almost completely eliminated, the only part that's left is to ensure that the test suites are complete and correct.
+
+In addition to automated tests we use checkstyle and Sonar for static analysis of our code. Our engineers routinely monitor the analysis reports and use the opportunities to correct and improve our code.
+
+Because of the large number of projects we contribute to, we developed solutions for automated deployment of services as scale, mostly for making our testing more efficient, but also to automate the deployment of our own infrastructure. We run our services not only on local computers or network but also in a number of clouds (like AWS and GCE) and coloc datacenters (Hetzner). Based on our needs we can automatically deploy, configure and wire together within minutes services at multiple locations using devops tools like Ansible, Puppet, Chef or SaltStack using Apache Brooklyn as an orchestrator.

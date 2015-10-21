@@ -2,7 +2,11 @@
 
 Spectrum System is a trusted technology partner working with a number of large organizations, especially in the financial industry.
 
-Spectrum System had a broad area of expertise, from legacy systems going back to mainframes (Algol and Cobol) to most modern, cutting edge open source technologies. Our development techniques, processes and practices were inspired from the latest trends in agile, devops and microservices, due to their proven effectiveness in delivering results quickly, especially in a distributed environment. Distributed environments are the norm nowadays, not only because our employees live in different time zones, or that we use systems and services scattered across the globe in private and public clouds (data centers), but also due to the fact that our customers operate in multiple geographies and visibility into our work is paramount.
+Spectrum System had a broad area of expertise, from legacy systems going back to mainframes (Algol and Cobol) to most modern, cutting edge open source technologies. Our development techniques, processes and practices were inspired from the latest trends in agile, devops and microservices, due to their proven effectiveness in delivering results quickly, especially in a distributed environment.
+
+![Continuous Integration](https://github.com/azbarcea/awsome-software-engineering/blob/master/files/spectrum-sytems-goods.png)
+
+Distributed environments are the norm nowadays, not only because our employees live in different time zones, or that we use systems and services scattered across the globe in private and public clouds (data centers), but also due to the fact that our customers operate in multiple geographies and visibility into our work is paramount.
 
 Spectrum Systems employs a number of very talented and experienced engineers on different continents. Some of our employees are internationally recognized experts in Open Standards and Open Source Software. (Hadrian is one of the authors of the WS-BPEL 2.0 specification, an expert in integration and cloud computing, public speaker and a Vice President at the Apache Software Foundation; TODO: add a few more).
 
@@ -35,7 +39,7 @@ All code is maintained and versioned in an SCM repository. While we have experie
 
 We use Jenkins for Continuous Integration. This ensures repeatable build and test results. We use Jenkins not only for automated builds of code just contributed, but also for build and delivery pipelines of downstream projects. For that reason the manual QA (both internal and on the customer side) is almost completely eliminated, the only part that's left is to ensure that the test suites are complete and correct.
 
-In addition to automated tests we use checkstyle and Sonar for static analysis of our code. Our engineers routinely monitor the analysis reports and use the opportunities to correct and improve our code.
+In addition to automated tests we use `checkstyle` and `Sonar` for static analysis of our code. Our engineers routinely monitor the analysis reports and use the opportunities to correct and improve our code.
 
 ![Continuous Integration](https://github.com/azbarcea/awsome-software-engineering/blob/master/files/spectrum-systems-CD.png)
 

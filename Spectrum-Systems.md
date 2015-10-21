@@ -4,7 +4,7 @@ Spectrum System is a trusted technology partner working with a number of large o
 
 Spectrum System had a broad area of expertise, from legacy systems going back to mainframes (Algol and Cobol) to most modern, cutting edge open source technologies. Our development techniques, processes and practices were inspired from the latest trends in agile, devops and microservices, due to their proven effectiveness in delivering results quickly, especially in a distributed environment.
 
-![Continuous Integration](https://github.com/azbarcea/awsome-software-engineering/blob/master/files/spectrum-sytems-goods.png)
+![Continuous Integration](https://github.com/azbarcea/awsome-software-engineering/blob/master/files/spectrum-systems-goods.png)
 
 Distributed environments are the norm nowadays, not only because our employees live in different time zones, or that we use systems and services scattered across the globe in private and public clouds (data centers), but also due to the fact that our customers operate in multiple geographies and visibility into our work is paramount.
 

@@ -1,7 +1,11 @@
 - [About](#about)
   - [Why Test Automation](#why-test-automation)
+  - [Manual vs. Automated](#manual-vs-automated)
   - [Automation Methodologies - Best method](#automation-methodologies---best-method)
     - [Communication (_Talk is cheap_)](#communication-talk-is-cheap)
+    - [Validation](#validation)
+    - [Training](#training)
+    - [Completion](#completion)
 
 # About
 

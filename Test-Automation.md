@@ -1,3 +1,8 @@
+- [About](#about)
+ - [Why Test Automation](#why-test-automation)
+ - [Automation Methodologies - Best method](#automation-methodologies---best-method)
+  - [Communication (_Talk is cheap_)](#communication-talk-is-cheap)
+
 # About
 
 Automated tests are an investment and, as with any investment, they need to be planned and discussed as a team.

@@ -64,7 +64,7 @@ A *completed* Test Script is a script that can be re-used with minimal touch. We
 
 Jenkins, Maven, Grunt, 
 
-## Testing frameworks we use:
+## Testing frameworks we use
 
 We use `JUnit`, `xmlunit`, `NUnit`, `Cucumber`, `Selenium`, `unittest`, `Test::Unit`, `Jasmine`.
 

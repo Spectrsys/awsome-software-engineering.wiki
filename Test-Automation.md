@@ -6,6 +6,7 @@
     - [Validation](#validation)
     - [Training](#training)
     - [Completion](#completion)
+  - [Web Testing](#web-testing) 
 
 # About
 
@@ -59,6 +60,17 @@ It's not over until the customer uses the services, and even after that. We make
 
 A *completed* Test Script is a script that can be re-used with minimal touch. We report the risk for upgrades by the amount of LOC to the Test Scripts. A test script is not over when it leaves the tester's hands, but when it doesn't have negative input from the Support team.
 
+## Build workflow
+
+Jenkins, Maven, Grunt, 
+
+## Testing frameworks we use:
+
+We use `JUnit`, `xmlunit`, `NUnit`, `Cucumber`, `Selenium`, `unittest`, `Test::Unit`, `Jasmine`.
+
+## Web Testing
+
+We use [Selenium](https://www.wikiwand.com/en/Selenium_(software)). *Selenium* is an Open-Source multi-browser tool for Web UI automation. All browsers, all versions are equally supported. Test script can be developed in any programming languages.
  
 
   
